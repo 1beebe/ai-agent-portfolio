@@ -1,4 +1,4 @@
-# AI Agent, Automation & Enablement Portfolio
+# Ligaya Beebe's AI agent, automation and workflow portfolio
 
 **Building AI workflows that are functional, transparent, and actually teachable.**
 
