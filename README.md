@@ -105,7 +105,9 @@ How I approach AI building and training, in priority order:
 
 ## 🤝 How I run my own work
 
-I run my business with a small team of AI agents across Claude, Grok, and Codex. Each one owns a single lane (job search, consulting offer, outreach, brand, blog, and a chief of staff that routes requests between them) and reads only what that lane needs from a shared, private notes vault synced through Git. They hand work to each other through one inbox folder, log everything they make to a shared work log, and nothing gets sent, posted, or merged without my explicit yes. It's the same pattern I teach: clear scope, small context, and a human who owns the output.
+I run my business with a small team of AI agents across Claude, Grok, and Codex. Each one owns a single lane and reads only what it needs from a shared, private notes vault synced through Git. They hand work to each other through one inbox folder, log everything they make to a shared work log (200+ entries in six weeks), and nothing gets sent, posted, or merged without my explicit yes. It's the same pattern I teach: clear scope, small context, and a human who owns the output.
+
+**[Read the case study →](case-studies/agent-team-and-second-brain.md)**
 
 ---
 
