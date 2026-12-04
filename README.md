@@ -4,21 +4,21 @@
 
 
 ---
-## 🎯 The Problem I'm Solving
+## 🎯 The problem I'm solving
 
-**AI tools are powerful, but most implementations are either too simplistic to be useful or too complex to understand and maintain.**
+**Most teams have AI tools. Few know how those tools help.** Implementations tend to be too simple to be useful or too complex to understand and maintain, and nobody designs the learning.
 
-I build AI agents, workflows, and enablement tools that bridge this gap. The solutions I build are:
+I do AI training and implementation for non-technical teams. I set up the tools, build the agents and workflows people will use, and design the course or workshop that gets them using it. What I build is:
 - **Functional** → Actually solve real problems in education, content workflows, and research
 - **Transparent** → Documented prompts and logic you can learn from and adapt
 - **Practical** → Production-ready examples with real inputs/outputs, not just demos
 
-My work focuses on **customer education, partner enablement, and applied AI for learning design**, proving that AI automation can improve both efficiency *and* understanding.
+I'm a teacher and instructional designer first, which is the difference: the build and the training come from the same person, so the team can run and change what we built after I leave.
 ---
 
-## 🧭 First Principles
+## 🧭 First principles
 
-How I approach AI building and enablement, in priority order:
+How I approach AI building and training, in priority order:
 
 1. **Understand the work before you automate it.** Before handing anything to an AI (or any automation), know the work well enough to recognize when the output is wrong.
 
@@ -46,7 +46,7 @@ How I approach AI building and enablement, in priority order:
   → A MindStudio AI agent that automatically processes PDF documents from email attachments, cleans up OCR text, and organizes documents with structured metadata.
 
 - [AI Image Model Comparison](https://1beebe.github.io/ai-agent-portfolio/image-model-comparison/) · *Feb 2026*
-  → A MindStudio workflow that runs 6 image generation models in parallel against the same prompt and delivers a stunning visual comparison, all from a single text input. My first vibe-coded build, and proof that no-code AI orchestration can produce genuinely sophisticated results.
+  → A MindStudio workflow that runs 6 image generation models in parallel against the same prompt and delivers a stunning visual comparison, all from a single text input. Runner-up in the MindStudio hackathon. My first vibe-coded build, and proof that no-code AI orchestration can produce genuinely sophisticated results.
 
   **How it works:** A user submits a rough text prompt → an LLM enhances it into a high-quality image generation prompt → two parallel execution groups fire all 6 models simultaneously → alt text is generated for each output → a fully custom frontend is generated to render the results as a beautiful side-by-side gallery. Includes metered billing per run.
 
@@ -81,27 +81,42 @@ How I approach AI building and enablement, in priority order:
 
   **What came out:** V1 was one small grid level, kind of mid. V2 is six courses you can play. Less process produced the better playable result. V1 over-engineered the process, and V2 described the player experience. Compare V1: [play](https://1beebe.github.io/marble-madness-ode/) · [repo](https://github.com/1beebe/marble-madness-ode). The full story is the [case study](https://github.com/1beebe/marble-descent#readme).
 
+- [Floss Party](https://github.com/1beebe/floss-party) · *Oct 2026*
+  → A daily floss tracker that throws you a disco party every time you floss, with a groove improvised fresh on every tap and a streak calendar.
+
+  **Why it's here:** It started as a single-file toy and is now where I'm learning, end to end, how to ship a real product: front end, back end, auth, payments, and an App Store listing. The README tracks each rung as I climb it.
+
+- [The Interviewer](https://interviewer.lbeebe.com) · [repo](https://github.com/1beebe/build-in-public) · *Nov 2026*
+  → An interview about what you built. Sign in with Buffer, paste a public GitHub repo or describe your week, and talk with an interviewer that already knows what you shipped. It pulls out the stories worth telling, shapes each into a draft or outline in only your words, and saves the ones you choose to Buffer as drafts. It won't make things up, and you finish the posts. My entry for Buffer Commit 2026.
+
+  **How it works:** It began as a bigger idea and I cut the scope to one strong loop: interview, then content. Scripted personas are run against the live interviewer before any prompt change ships, and the same interview also runs as a plugin in your own agent.
+
+- [Longform](https://longform.lbeebe.com) · [repo](https://github.com/1beebe/longform) · *Nov 2026*
+  → Plans a long-form piece around your Buffer queue. Pick your draft in Google Docs, and it finds an open day to publish, suggests supporting posts drawn from the draft, and saves the ones you keep to Buffer as dated drafts. Nothing publishes on its own.
+
 ---
 
-## 🏛️ Related Work
+## 🤝 How I run my own work
+
+I run my business with a small team of AI agents across Claude, Grok, and Codex. Each one owns a single lane (job search, consulting offer, outreach, brand, blog, and a chief of staff that routes requests between them) and reads only what that lane needs from a shared, private notes vault synced through Git. They hand work to each other through one inbox folder, log everything they make to a shared work log, and nothing gets sent, posted, or merged without my explicit yes. It's the same pattern I teach: clear scope, small context, and a human who owns the output.
+
+---
+
+## 🏛️ Related work
 
 - [AI Architect Program](https://github.com/1beebe/ai-architect-program) · *Dec 2025 – Feb 2026*
-  → A 6-week cohort workshop (91 registrants, zero paid marketing, 96% satisfaction) exploring how Claude Code turns raw survey CSVs into polished data stories and stakeholder reports.
+  → A 6-week cohort workshop (144 registrants, zero paid marketing, 96% satisfaction) exploring how Claude Code turns raw survey CSVs into polished data stories and stakeholder reports.
 
 ---
 
-## 📖 What You'll Find in Each Repo
-Each project repo contains:
-- **README.md** → overview, features, outcomes, limitations  
-- **/assets** → screenshots, demo GIFs, diagrams  
-- **/prompts** → system prompts & workflow logic  
-- **/data-samples** → dummy JSON/CSV inputs and outputs  
+## 📖 What you'll find in the repos
+Most project repos include a README with an overview, outcomes, and limitations, plus the prompts, workflow logic, and dummy sample data behind the build.
 
 ---
 
-## 👋 About Me
+## 👋 About me
 
-I'm **Ligaya Beebe**, founder of [L. Beebe LLC](https://lbeebe.com) (AI enablement, agent development, and program management for non-technical teams) and co-founder of [10xJobs](https://10xjobs.co).
+I'm **Ligaya Beebe**, founder of [L. Beebe LLC](https://lbeebe.com) (AI training and implementation for non-technical teams; see [how implementation works](https://lbeebe.com/implementation/)) and co-founder of [10xJobs](https://10xjobs.co), an AI-powered job search platform. I've trained 200+ professionals as of October 2026, most of whom would never call themselves technical.
 
 Before AI, I spent my career helping people learn things they were convinced they couldn't: first in remote China, then NYC public schools, then 9+ years running U.S. State Department-funded education programs across 12+ countries. AI adoption is the same problem in a new context. Most people don't struggle with AI because they're not smart enough. Nobody designed the learning for them. That's the gap this portfolio is built around.
 
@@ -111,6 +126,6 @@ Before AI, I spent my career helping people learn things they were convinced the
 
 ---
 
-## 💬 Want to Connect?
-Interested in collaborating, learning more about a specific project, or discussing AI in education/enablement?  
+## 💬 Want to connect?
+Interested in collaborating, learning more about a specific project, or talking through AI training and implementation for your team?  
 📩 [Book a chat](https://calendly.com/ligaya-b/chat)
