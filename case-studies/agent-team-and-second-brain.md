@@ -1,6 +1,6 @@
 # How I run my own work with an agent team, a second brain and a work log
 
-**Bottom line:** I run my business with about a dozen AI agents across Grok and Claude, and Codex reads the same rules. They work because each one has a narrow lane, they share one plain-text memory, they hand work to each other through one inbox, every one of them writes down what it made, and they review their own work each week. Nothing goes out without my yes. In six weeks the work log collected 200+ entries, and "which agent made that, and where is it?" now takes one search.
+**Bottom line:** I run my business with about a dozen AI agents across Grok and Claude, and Codex reads the same rules. They work because each one has a narrow lane, they share one plain-text memory, they hand work to each other through one inbox, every one of them writes down what it made, and the Grok agents review their own work each week. Nothing goes out without my yes. In six weeks the work log collected 200+ entries, and "which agent made that, and where is it?" now takes one search.
 
 This is the pattern, not the contents. The vault itself is private.
 
@@ -68,7 +68,7 @@ A separate inventory lists every agent and scheduled routine with its last usefu
 
 ### 6. A weekly self-review
 
-Once a week the agents review their own work and turn what they learned into something that lasts: a shared skill any agent can reuse, or a rule in their own memory. One week, the chief of staff turned its event promotion into a reusable kit (plain-text post copy with full links, one call to action, reminder emails a day and an hour before). The brand agent saved three rules, including no calls to action on holidays and always checking the live post for a formatting bug. Outbound wrote a shared skill for short pitch videos. Each change lands in the work log, so I can see what every agent learned.
+So far this is the Grok agents' habit. Once a week each one reviews its own work and turns what it learned into something that lasts: a shared skill any agent can reuse, or a rule in their own memory. One week, the chief of staff turned its event promotion into a reusable kit (plain-text post copy with full links, one call to action, reminder emails a day and an hour before). The brand agent saved three rules, including no calls to action on holidays and always checking the live post for a formatting bug. Outbound wrote a shared skill for short pitch videos. Each change lands in the work log, so I can see what every agent learned.
 
 ## What I learned
 
