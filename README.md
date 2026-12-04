@@ -81,6 +81,13 @@ How I approach AI building and training, in priority order:
 
   **What came out:** V1 was one small grid level, kind of mid. V2 is six courses you can play. Less process produced the better playable result. V1 over-engineered the process, and V2 described the player experience. Compare V1: [play](https://1beebe.github.io/marble-madness-ode/) · [repo](https://github.com/1beebe/marble-madness-ode). The full story is the [case study](https://github.com/1beebe/marble-descent#readme).
 
+- [Writing agent evaluation](https://lbeebe.com/implementation/) · *Oct 2026*
+  → A stress test of a nonprofit's writing agent in MindStudio, done for a client. I wrote 11 test briefs and ran each one 3 times through a copy of the agent, then ran 9 more drafts through the live agent: 42 drafts in all. Only 7 were ready to send, 13 needed edits, and 22 had something off.
+
+  **What the tests caught:** added facts that weren't in the brief (21 of 42), unsure details stated as fact (6 of 6, on the one brief that had them), em dashes in headlines and subject lines (16 of 42), and lines it had already rejected coming back (13 of 42).
+
+  **What I recommended:** write [CONFIRM: x] whenever a fact is missing instead of making one up, a 5-check review checklist staff run on every draft, and a quarterly audit that reruns the same 11 briefs. The findings belong to the client, so this example names no one.
+
 - [Floss Party](https://github.com/1beebe/floss-party) · *Oct 2026*
   → A daily floss tracker that throws you a disco party every time you floss, with a groove improvised fresh on every tap and a streak calendar.
 
