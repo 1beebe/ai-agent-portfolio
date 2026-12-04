@@ -1,6 +1,6 @@
 # How I run my own work with an agent team, a second brain and a work log
 
-**Bottom line:** I run my business with about a dozen AI agents across Grok and Claude, and Codex reads the same rules. They work because each one has a narrow lane, they share one plain-text memory, they hand work to each other through one inbox, and every one of them writes down what it made. Nothing goes out without my yes. In six weeks the work log collected 200+ entries, and "which agent made that, and where is it?" now takes one search.
+**Bottom line:** I run my business with about a dozen AI agents across Grok and Claude, and Codex reads the same rules. They work because each one has a narrow lane, they share one plain-text memory, they hand work to each other through one inbox, every one of them writes down what it made, and they review their own work each week. Nothing goes out without my yes. In six weeks the work log collected 200+ entries, and "which agent made that, and where is it?" now takes one search.
 
 This is the pattern, not the contents. The vault itself is private.
 
@@ -66,11 +66,16 @@ From October 26 to December 4 the log collected 203 entries from more than ten a
 
 A separate inventory lists every agent and scheduled routine with its last useful signal. Each Monday the chief of staff reviews it, and anything with no useful signal for two weeks becomes a candidate to pause or delete. I make the call.
 
+### 6. A weekly self-review
+
+Once a week the agents review their own work and turn what they learned into something that lasts: a shared skill any agent can reuse, or a rule in their own memory. One week, the chief of staff turned its event promotion into a reusable kit (plain-text post copy with full links, one call to action, reminder emails a day and an hour before). The brand agent saved three rules, including no calls to action on holidays and always checking the live post for a formatting bug. Outbound wrote a shared skill for short pitch videos. Each change lands in the work log, so I can see what every agent learned.
+
 ## What I learned
 
 - **Approval is the architecture.** No agent sends, posts, submits or merges without my explicit yes in chat, and no agent treats another agent's say-so as my approval. That one rule is what lets me give agents real access.
 - **Never invent, always ask.** Agents leave a gap or ask rather than guess a fact, a price or a date. A guessed fact in a resume or proposal costs more than the question.
 - **Collisions are normal, so make them safe.** When two agents append at once, git catches it. The rule is pull, append, push, and if a merge conflicts, stop and show me. We merge and keep both sets of lines; nobody rewrites history.
+- **Lessons have to land somewhere.** A self-review that ends in a note gets forgotten. One that ends in a skill or a memory rule changes what the agent does next week.
 - **Agents go stale quietly.** The inventory caught a weekly routine with no signal for about ten weeks and two scheduled reminders that never fired. Without the Monday review I'd never have noticed.
 - **Ownership by folder breaks down.** One folder ended up holding three lanes' work. The fix was ownership by note, written down, until it's worth splitting the folder.
 
