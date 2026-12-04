@@ -68,7 +68,7 @@ A separate inventory lists every agent and scheduled routine with its last usefu
 
 ### 6. A weekly self-review
 
-So far this is the Grok agents' habit. Once a week each one reviews its own work and turns what it learned into something that lasts: a shared skill any agent can reuse, or a rule in their own memory. One week, the chief of staff turned its event promotion into a reusable kit (plain-text post copy with full links, one call to action, reminder emails a day and an hour before). The brand agent saved three rules, including no calls to action on holidays and always checking the live post for a formatting bug. Outbound wrote a shared skill for short pitch videos. Each change lands in the work log, so I can see what every agent learned.
+So far this is the Grok agents' habit. Once a week each one reviews its own work and turns what it learned into something that lasts: a shared skill any agent can reuse, or a rule in its own memory. One week, the chief of staff turned its event promotion into a reusable kit (plain-text post copy with full links, one call to action, reminder emails a day and an hour before). The brand agent saved three rules, including no calls to action on holidays and always checking the live post for a formatting bug. Outbound wrote a shared skill for short pitch videos. Each change lands in the work log, so I can see what each one learned.
 
 ## What I learned
 
