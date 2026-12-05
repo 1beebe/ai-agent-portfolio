@@ -12,6 +12,16 @@ Adding AI made it worse before it made it better. I had agents in different apps
 
 More agents weren't the fix. Shared memory, clear ownership, and a paper trail were.
 
+## What changed
+
+For most of the year I worked locally, usually with just Claude Code. Then I figured out how to work with more than one agent at a time. Different agents have different strengths, and when I run out of usage on one tool, I can carry on the same work in another. The shared vault is what makes that hand-off possible, because every agent reads the same notes and writes to the same log.
+
+You can see the change in my commit history.
+
+![Bar chart of my GitHub commits per week in 2026. Weeks stay under about 30 commits until late October, then jump to between 58 and 76 a week.](images/github-commits-2026.png)
+
+*My GitHub commits per week in 2026, across public and private repos, counted from GitHub's commit search on December 5. The second brain repo started on July 11, and from then until late October I averaged about 12 commits a week. On October 26 the agents started sharing one work log, and from then through December 5 it was about 70 a week.*
+
 ## What I built
 
 ### 1. A second brain the agents share
