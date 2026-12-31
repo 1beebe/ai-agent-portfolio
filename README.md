@@ -102,7 +102,7 @@ How I approach AI building and training, in priority order:
 - [Longform](https://longform.lbeebe.com) · [repo](https://github.com/1beebe/longform) · *Nov 2026*
   → Plans a long-form piece around your Buffer queue. Pick your draft in Google Docs, and it finds an open day to publish, suggests supporting posts drawn from the draft, and saves the ones you keep to Buffer as dated drafts. Nothing publishes on its own.
 
-- [Where the Wind Sleeps](https://wind.lbeebe.com) · *Dec 2026*
+- [Where the Wind Sleeps](https://wind.lbeebe.com) · [repo](https://github.com/1beebe/where-the-wind-sleeps) · *Dec 2026*
   → A calm 3D flying game for phone or computer, made with AI over Christmas 2026. I'm not a game dev or even much of a gamer. I kept seeing beautiful worlds people were building with AI, and I wanted to try my hand at making something cool of my own.
 
   **How it works:** Claude Code built it and I directed, a lot of it from my phone: I'd play, say what bothered me, share some inspo screenshots, and play again. My Grok agent took a pass at the visuals, and family members played and gave feedback. There are no image or sound files. The valley and its music are all drawn and played by code.
