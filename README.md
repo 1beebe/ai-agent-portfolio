@@ -14,6 +14,7 @@ I do AI training and implementation for non-technical teams. I set up the tools,
 - **Practical** → Production-ready examples with real inputs/outputs, not just demos
 
 I'm a teacher and instructional designer first, which is the difference: the build and the training come from the same person, so the team can run and change what we built after I leave.
+
 ---
 
 ## 🧭 First principles
@@ -79,7 +80,7 @@ How I approach AI building and training, in priority order:
 
   **How it works:** I built the same game two ways. V1 (Opus 4.8, Sep 6, 2026) used a long brief of about 400 words and four design subagents. V2 (Opus 5.5, Oct 7, 2026) used a short Boris Cherny-style prompt of about 70 words that described the player experience, then let the model cook. V2 onboarding is a bubble level, a practice round, and a way to recalibrate, shaped by friends who played V1 and found the controls confusing. Phone tilt works from the [GitHub Pages](https://1beebe.github.io/marble-descent/) build.
 
-  **What came out:** V1 was one small grid level, kind of mid. V2 is six courses you can play. Less process produced the better playable result. V1 over-engineered the process, and V2 described the player experience. Compare V1: [play](https://1beebe.github.io/marble-madness-ode/) · [repo](https://github.com/1beebe/marble-madness-ode). The full story is the [case study](https://github.com/1beebe/marble-descent#readme).
+  **What came out:** V1 was one small grid level, kind of mid. V2 is six courses you can play. Less process produced the better playable result. V1 over-engineered the process, and V2 described the player experience. Compare V1: [play](https://1beebe.github.io/marble-madness-ode/) · [repo](https://github.com/1beebe/marble-madness-ode). In December I ran the same prompt again on a newer model and got [Glass Float](https://1beebe.github.io/marble-descent/glass-float/), a sunny harbor world. The full story is the [case study](https://github.com/1beebe/marble-descent#readme).
 
 - [Writing agent evaluation](https://lbeebe.com/implementation/) · *Oct 2026*
   → A stress test of a nonprofit's writing agent in MindStudio, done for a client. I wrote 11 test briefs and ran each one 3 times through a copy of the agent, then ran 9 more drafts through the live agent: 42 drafts in all. Only 7 were ready to send, 13 needed edits, and 22 had something off.
@@ -100,6 +101,13 @@ How I approach AI building and training, in priority order:
 
 - [Longform](https://longform.lbeebe.com) · [repo](https://github.com/1beebe/longform) · *Nov 2026*
   → Plans a long-form piece around your Buffer queue. Pick your draft in Google Docs, and it finds an open day to publish, suggests supporting posts drawn from the draft, and saves the ones you keep to Buffer as dated drafts. Nothing publishes on its own.
+
+- [Where the Wind Sleeps](https://wind.lbeebe.com) · *Dec 2026*
+  → A calm 3D flying game for phone or computer, made with AI over Christmas 2026. I'm not a game dev or even much of a gamer. I kept seeing beautiful worlds people were building with AI, and I wanted to try my hand at making something cool of my own.
+
+  **How it works:** Claude Code built it and I directed, a lot of it from my phone: I'd play, say what bothered me, share some inspo screenshots, and play again. My Grok agent took a pass at the visuals, and family members played and gave feedback. There are no image or sound files. The valley and its music are all drawn and played by code.
+
+  **What held it together:** the hero of the game is the scenery, the valley is a character as much as a setting, and every view needs some kind of compositional rule. The main artistic influence is Studio Ghibli, especially *Nausicaä of the Valley of the Wind* and *Porco Rosso*. The world, characters and music are original, and the game isn't affiliated with the studio.
 
 ---
 
